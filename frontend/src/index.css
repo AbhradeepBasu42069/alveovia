@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-bg: #f7f4ef;
+  --color-ink: #0a0a0a;
+  --color-muted: #666666;
+  --color-hairline: #d4d0c8;
+  --color-surface: #ffffff;
+  --color-accent: #0d3b3b;
+  --color-accent-light: #e8f0f0;
+  --color-danger: #dc2626;
+  --color-warning: #d97706;
+  --color-success: #059669;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: var(--font-display); }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-hairline); }
+
+.hairline { border: 1px solid var(--color-hairline); }
+.hairline-b { border-bottom: 1px solid var(--color-hairline); }
+.hairline-t { border-top: 1px solid var(--color-hairline); }
+
+.panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-hairline);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 0;
+}
+
+.leaflet-container {
+  background: #e8e4dc;
+  font-family: inherit;
+}
+
+.map-label {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 11px;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+@media (pointer: fine) {
+  body.has-custom-cursor { cursor: none; }
+}

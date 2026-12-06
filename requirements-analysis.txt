@@ -1,0 +1,8 @@
+# Environment used for the revision experiments (Python 3.11.9, Windows 11).
+# The service itself needs only backend/requirements-lite.txt; these add the
+# packages the analysis scripts in scripts/revision/ import.
+-r backend/requirements-lite.txt
+scipy==1.15.3
+SALib==1.6.0
+matplotlib==3.11.2
+pytest

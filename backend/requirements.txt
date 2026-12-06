@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# ALVEOVIA - Digital Lung Twin :: backend dependencies
+# ---------------------------------------------------------------------------
+
+# --- Web / API -------------------------------------------------------------
+fastapi==0.118.0
+uvicorn[standard]==0.37.0
+pydantic==2.11.9
+pydantic-settings==2.11.0
+python-multipart==0.0.20
+httpx==0.28.1
+
+# --- Persistence -----------------------------------------------------------
+SQLAlchemy==2.0.43
+alembic==1.16.5
+# PostgreSQL driver is optional; SQLite is the zero-config default.
+# psycopg[binary]==3.2.10
+
+# --- Scientific core -------------------------------------------------------
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.2
+pyarrow==21.0.0
+
+# --- Classical ML ----------------------------------------------------------
+scikit-learn==1.7.2
+xgboost==3.0.5
+lightgbm==4.6.0
+catboost==1.2.8
+shap==0.48.0
+
+# --- Deep learning ---------------------------------------------------------
+# Install the CPU wheel explicitly: the default Windows wheel bundles CUDA and
+# is ~2.4 GB, which nothing in this project needs. For GPU training, install
+# the CUDA build separately.
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0
+
+# --- Optimisation ----------------------------------------------------------
+optuna==4.5.0
+
+# --- Utilities -------------------------------------------------------------
+joblib==1.5.2
+orjson==3.11.3
+python-dateutil==2.9.0.post0
+tqdm==4.67.1
+rich==14.1.0

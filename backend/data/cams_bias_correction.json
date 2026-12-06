@@ -1,0 +1,38 @@
+{
+ "regions": [
+  {
+   "bbox": [
+    28.4,
+    76.85,
+    28.9,
+    77.45
+   ],
+   "pm2_5": {
+    "a": 1.184746132547984,
+    "b": 0.7027741442148729
+   },
+   "pm10": {
+    "a": 4.019743787269193,
+    "b": 0.09101317519344414
+   }
+  },
+  {
+   "bbox": [
+    12.6,
+    78.8,
+    13.4,
+    79.5
+   ],
+   "pm2_5": {
+    "a": 0.5978070715700422,
+    "b": 1.0
+   },
+   "pm10": {
+    "a": 0.6045853506382036,
+    "b": 1.0
+   }
+  }
+ ],
+ "fitted_on": "OpenAQ archive of CPCB/DPCC/IMD/IITM/UPPCB/HSPCB/APPCB hourly PM, 2025-12-01..2026-11-30",
+ "form": "ln C = a + b ln C_cams, fitted through the line-source downscaling at the monitor sites"
+}

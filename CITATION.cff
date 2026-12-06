@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this archive."
+title: "ALVEOVIA: phenotype-aware digital lung twin and deposited-dose routing (code and data)"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/GITHUB-USERNAME/alveovia"
+doi: "10.5281/zenodo.XXXXXXX"
+authors:
+  - given-names: Abhradeep
+    family-names: Basu
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, India"
+  - given-names: Krishna Rani
+    family-names: Samal K.
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, India"
+preferred-citation:
+  type: article
+  title: "ALVEOVIA: A Phenotype-Aware Digital Lung Twin for Deposited-Dose-Minimizing Multi-Modal Route Selection in Polluted Urban Road Networks"
+  journal: "IEEE Access"
+  year: 2026
+  authors:
+    - given-names: Abhradeep
+      family-names: Basu
+    - given-names: Krishna Rani
+      family-names: Samal K.

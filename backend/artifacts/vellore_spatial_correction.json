@@ -1,0 +1,8 @@
+{
+  "center_lat": 12.9165,
+  "center_lon": 79.1325,
+  "pm25_coef_lat": -0.8,
+  "pm25_coef_lon": 0.5,
+  "trained_on": "Open-Meteo CAMS Vellore panel + urban gradient prior",
+  "note": "Bounded spatial residual; physics remains primary."
+}
