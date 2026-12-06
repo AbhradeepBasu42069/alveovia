@@ -12,7 +12,7 @@ ALVEOVIA scores urban routes by the PM2.5 mass a traveller deposits in the lungs
 4. ICRP-66 deposition with kinetic hygroscopic growth;
 5. a lung twin that is updated from home spirometry with an ensemble Kalman filter.
 
-The archived input data and every raw output behind the tables and figures are on Zenodo: **https://doi.org/10.5281/zenodo.XXXXXXX**
+The input data and every raw output behind the tables and figures are in the data archive `alveovia-data-v1.0.0.zip`, attached to the v1.0.0 release of this repository: **https://github.com/AbhradeepBasu42069/alveovia/releases/tag/v1.0.0**
 
 ## Contents
 
@@ -60,7 +60,7 @@ Optional keys (TomTom flow display, NASA FIRMS fire alerts) go in `backend/.env`
 
 ## Reproducing the article
 
-Download the data archive from Zenodo and extract it into the repository root. It adds `data_revision/` and `docs/`. All scripts read and write paths relative to the repository root.
+Download `alveovia-data-v1.0.0.zip` from the [v1.0.0 release](https://github.com/AbhradeepBasu42069/alveovia/releases/tag/v1.0.0) and extract it into the repository root. It adds `data_revision/` and `docs/`. All scripts read and write paths relative to the repository root.
 
 | Article element | Command | Output |
 |---|---|---|
@@ -100,7 +100,7 @@ The study inputs can be rebuilt from their public sources:
 | CAMS fields and meteorology | `python scripts/revision/fetch_regional.py 2025-12-01 2026-11-30` | Open-Meteo archive |
 | CPCB monitor series | `python scripts/revision/fetch_monitors.py 2025-12-01 2026-11-30` | OpenAQ archive |
 
-These sources change over time, so the archived copies in the Zenodo record are the ones the article used.
+These sources change over time, so the copies in the release data archive are the ones the article used.
 
 Run times on a consumer laptop:
 - `routing_fields.py` and `routing_study.py`: tens of minutes per city and variant;
@@ -118,7 +118,7 @@ The burden indices (LBI, CBI, RRI) are illustrative summaries, not validated cli
 
 ## Citation
 
-See `CITATION.cff`. Please cite both the article and the Zenodo archive.
+See `CITATION.cff`. Please cite the article and this repository.
 
 ## Contact
 
