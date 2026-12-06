@@ -13,6 +13,6 @@ frontend/dist/
 backend/.env
 backend/data/cache/
 
-# Data archive from Zenodo (extract into the repository root; not tracked)
+# Data archive from the v1.0.0 release (extract into the repository root; not tracked)
 data_revision/
 docs/
